@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BP Log</string>
+    <string name="app_subtitle">Ваш дневник давления</string>
+    <string name="settings">Настройки</string>
+    <string name="new_entry">Новая запись</string>
+    <string name="edit_entry">Редактировать запись</string>
+    <string name="average_7_days">Среднее за 7 дней</string>
+    <string name="pressure">Давление</string>
+    <string name="pulse">Пульс</string>
+    <string name="history">История</string>
+    <string name="delete_entry_title">Удалить запись?</string>
+    <string name="delete_entry_message">Вы уверены, что хотите удалить эту запись? Это действие нельзя отменить.</string>
+    <string name="delete">Удалить</string>
+    <string name="cancel">Отмена</string>
+    <string name="ok">ОК</string>
+    <string name="save">Сохранить</string>
+    <string name="back">Назад</string>
+    <string name="bpm">уд/мин</string>
+    
+    <string name="date">Дата</string>
+    <string name="time">Время</string>
+    <string name="morning">Утро</string>
+    <string name="day">День</string>
+    <string name="evening">Вечер</string>
+    <string name="systolic_simple">Верхнее</string>
+    <string name="systolic_medical">Систолическое</string>
+    <string name="diastolic_simple">Нижнее</string>
+    <string name="diastolic_medical">Диастолическое</string>
+    <string name="note_optional">Заметка (опционально)</string>
+    <string name="switch_to_clock">Переключить на часы</string>
+    <string name="switch_to_keyboard">Переключить на клавиатуру</string>
+
+    <string name="general">Общие</string>
+    <string name="confirm_delete">Подтверждение удаления</string>
+    <string name="confirm_delete_subtitle">Спрашивать перед удалением записи</string>
+    <string name="simple_labels">Простые названия</string>
+    <string name="simple_labels_subtitle">Использовать "Верхнее/Нижнее" вместо медицинских терминов</string>
+    <string name="notifications">Уведомления</string>
+    <string name="disabled">Выключено</string>
+    <string name="data">Данные</string>
+    <string name="export_pdf">Экспорт в PDF</string>
+    <string name="export_pdf_subtitle">Создать отчет для печати</string>
+    <string name="send_report">Отправить отчет</string>
+
+    <string name="pdf_report_title">Отчет о давлении</string>
+    <string name="pdf_generated_at">Сформирован: </string>
+    <string name="pdf_header_datetime">Дата/Время</string>
+    <string name="pdf_header_period">Период</string>
+    <string name="pdf_header_sys">Сис.</string>
+    <string name="pdf_header_dia">Диа.</string>
+    <string name="pdf_header_pulse">Пульс</string>
+    <string name="pdf_header_note">Заметка</string>
+
+    <string name="notification_channel_name">Напоминания</string>
+    <string name="notification_channel_description">Напоминания о измерении давления</string>
+    <string name="notification_title">Время измерить давление</string>
+    <string name="notification_text">Не забудьте записать показатели в дневник</string>
+    <string name="notification_action_add">Добавить запись</string>
+    <string name="notification_action_snooze">Отложить на 30 мин</string>
+
+    <string name="language">Язык</string>
+    <string name="language_system">Системный</string>
+    <string name="language_english">Английский</string>
+    <string name="language_russian">Русский</string>
+
+    <string name="bp_low">Пониженное давление</string>
+    <string name="bp_normal">Нормальное давление</string>
+    <string name="bp_elevated">Повышенное давление</string>
+    <string name="bp_high">Сильно повышенное давление</string>
+</resources>

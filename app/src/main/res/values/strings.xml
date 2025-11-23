@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">BP Log</string>
+    <string name="app_subtitle">Your health under control</string>
+    <string name="settings">Settings</string>
+    <string name="new_entry">New Entry</string>
+    <string name="edit_entry">Edit Entry</string>
+    <string name="average_7_days">7-day Average</string>
+    <string name="pressure">Pressure</string>
+    <string name="pulse">Pulse</string>
+    <string name="history">History</string>
+    <string name="delete_entry_title">Delete Entry?</string>
+    <string name="delete_entry_message">Are you sure you want to delete this entry? This action cannot be undone.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="save">Save</string>
+    <string name="back">Back</string>
+    <string name="bpm">bpm</string>
+    
+    <string name="date">Date</string>
+    <string name="time">Time</string>
+    <string name="morning">Morning</string>
+    <string name="day">Day</string>
+    <string name="evening">Evening</string>
+    <string name="systolic_simple">Upper</string>
+    <string name="systolic_medical">Systolic</string>
+    <string name="diastolic_simple">Lower</string>
+    <string name="diastolic_medical">Diastolic</string>
+    <string name="note_optional">Note (optional)</string>
+    <string name="switch_to_clock">Switch to Clock</string>
+    <string name="switch_to_keyboard">Switch to Keyboard</string>
+
+    <string name="general">General</string>
+    <string name="confirm_delete">Confirm Deletion</string>
+    <string name="confirm_delete_subtitle">Ask before deleting an entry</string>
+    <string name="simple_labels">Simple Labels</string>
+    <string name="simple_labels_subtitle">Use "Upper/Lower" instead of medical terms</string>
+    <string name="notifications">Notifications</string>
+    <string name="disabled">Disabled</string>
+    <string name="data">Data</string>
+    <string name="export_pdf">Export to PDF</string>
+    <string name="export_pdf_subtitle">Create printable report</string>
+    <string name="send_report">Send Report</string>
+
+    <string name="pdf_report_title">Blood Pressure Report</string>
+    <string name="pdf_generated_at">Generated: </string>
+    <string name="pdf_header_datetime">Date/Time</string>
+    <string name="pdf_header_period">Period</string>
+    <string name="pdf_header_sys">Sys.</string>
+    <string name="pdf_header_dia">Dia.</string>
+    <string name="pdf_header_pulse">Pulse</string>
+    <string name="pdf_header_note">Note</string>
+
+    <string name="notification_channel_name">Reminders</string>
+    <string name="notification_channel_description">Blood pressure measurement reminders</string>
+    <string name="notification_title">Time to measure BP</string>
+    <string name="notification_text">Don\'t forget to log your readings</string>
+    <string name="notification_action_add">Add Entry</string>
+    <string name="notification_action_snooze">Snooze 30m</string>
+
+    <string name="language">Language</string>
+    <string name="language_system">System</string>
+    <string name="language_english">English</string>
+    <string name="language_russian">Russian</string>
+
+    <string name="bp_low">Low Blood Pressure</string>
+    <string name="bp_normal">Normal Blood Pressure</string>
+    <string name="bp_elevated">Elevated Blood Pressure</string>
+    <string name="bp_high">High Blood Pressure</string>
+</resources>
